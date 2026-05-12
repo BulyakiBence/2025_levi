@@ -10,6 +10,8 @@ body {
     background-position: center;
     padding: 100px 0;
     margin-bottom: 30px;
+    color: white;
+    text-align: center;
 }
 
 .hero h2 {
@@ -25,14 +27,18 @@ h2 {
     color: #2c3e50;
     margin-bottom: 30px;
     padding-bottom: 10px;
+    border-bottom: 1px solid #3498db;
 }
 
 /* Kártya stílusok */
 .card {
     transition: transform 0.3s;
     margin-bottom: 20px;
-}
 
+}
+.card:hover {
+    transform:scale(1.1);
+}
 .card-img-top {
     height: 200px;
     object-fit: cover;
@@ -40,6 +46,7 @@ h2 {
 
 /* Táblázat stílusok */
 .table {
+    box-shadow: 3px 4px 5px grey;
     margin: 20px 0;
 }
 
@@ -47,4 +54,8 @@ h2 {
 #forrasok a {
     color: #776e6e;
     font-style: italic;
+    text-decoration: none;
+}
+#forrasok:hover {
+    color: #3498db;
 }
